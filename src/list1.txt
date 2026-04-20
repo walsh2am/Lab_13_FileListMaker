@@ -1,3 +1,5 @@
-apple
 bananas
 grapes
+Lettuce
+apple
+Strawberries
